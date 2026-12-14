@@ -19,7 +19,7 @@ Every Call and Whatsservices button reads from **one file: `js/config.js`**.
 ```js
 window.aliaescortservices_CONFIG = {
   contact: {
-    phone: "+91 8825024048",       // Call buttons → tel:+918825024048
+    phone: "+91 0000000000",       // Call buttons → tel:+910000000000
     phoneDisplay: "",               // shown as text; empty = show phone as written
     whatsservices: "",                   // Whatsservices buttons → https://wa.me/<number>; empty = use phone
     whatsservicesMessage: "Hi aliaescortservices team, I have a question.",

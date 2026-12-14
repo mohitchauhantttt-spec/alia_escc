@@ -18,7 +18,7 @@
 window.aliaescortservices_CONFIG = {
   brand: "aliaescortservices",
   contact: {
-    phone: "+91 8825024048",
+    phone: "+91 0000000000",
     phoneDisplay: "",
     whatsservices: "",
     whatsservicesMessage: "Hi aliaescortservices team, I have a question.",
