@@ -1,8 +1,4 @@
-# aliaescortservices — verified online Call girls for adults (frontend demo)
 
-A static, mobile-first demo website for **aliaescortservices**, a Call girls services concept for adults (18+) in India. Plain HTML, CSS and vanilla JavaScript: no backend, no build step, no dependencies. It includes 12 fictional sample members with illustrated portraits; all contact details are placeholders.
-
-The design system (Plum + Charcoal Noir theme, Cormorant Garamond + Manrope, components) is carried over from the Velure template.
 
 ## Run it
 
